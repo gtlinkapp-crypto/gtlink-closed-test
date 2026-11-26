@@ -6,6 +6,12 @@ is replaced with a translation in your language. Works offline too. Interface in
 We need testers for the Google Play **closed test** (Google requires 12+ testers for 14 days in a row).
 **Test-for-test:** leave a link to your own closed test in [Issues](../../issues) — we will join and test your app too.
 
+## 🎁 Bonus for testers: Gallery app (free)
+As a thank-you, every tester gets our ad-free **Gallery** app for free: photos and videos, 60 languages,
+**no ads and no internet permission** — nothing leaves your phone. Android 10+.
+**Download:** https://drive.google.com/file/d/18QiWZ1AM2-9v5gpvjllg8DDz7FI7oOCt/view?usp=sharing
+(the link always points to the latest version; Android will ask to allow installing from your browser/Files app).
+
 ## How to join (2 minutes)
 Requires **Android 10 or newer**.
 1. Join the Google Group with the Google account you use on your phone:
